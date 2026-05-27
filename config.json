@@ -1,0 +1,9 @@
+{
+    "video_folder": "C:\\Users\\Administrator\\WorkBuddy\\2026-05-26-17-20-22\\videos",
+    "cookie_file": "C:\\Users\\Administrator\\WorkBuddy\\2026-05-26-17-20-22\\.workbuddy\\cookies\\baijiahao_account.json",
+    "headless": true,
+    "upload_delay_seconds": 10,
+    "title_max_length": 30,
+    "default_tags": [],
+    "auto_tags_from_filename": true
+}
